@@ -1,0 +1,26 @@
+{
+    "5": {
+        "id": 1776132266,
+        "name": "IPA",
+        "deskripsi": "Penjelasan tentang IPA",
+        "gambar": "https://asset-2.tstatic.net/priangan/foto/bank/images/Link-Buku-Kurikulum-Merdeka-Kelas-10-SMAMA-Mapel-IPA-Bab-5.jpg",
+        "kategori": "Sekolah",
+        "status": "Mulai"
+    },
+    "7": {
+        "id": 1776132312,
+        "name": "Gotong Kroyong",
+        "deskripsi": "bergotong royong di komplek",
+        "gambar": "https://4.bp.blogspot.com/-H0xKeA4-W8Q/Wckew1hU0FI/AAAAAAAAAAk/i3IgYmaRMXMke1xVY7yBC8ZeB-lGyayJQCLcBGAs/s1600/Picture-1_Gotong-Royong.jpg",
+        "kategori": "Lainnya",
+        "status": "Proses"
+    },
+    "8": {
+        "id": 1776132685,
+        "name": "Bersihkan Rumah",
+        "deskripsi": "Harus membersihkan rumahh",
+        "gambar": "https://umroh.com/blog/wp-content/uploads/2018/10/21768320_10213953317288268_1077691341023068598_n.jpg",
+        "kategori": "Pribadi",
+        "status": "Selesai"
+    }
+}

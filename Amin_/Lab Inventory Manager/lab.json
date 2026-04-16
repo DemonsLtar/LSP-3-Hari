@@ -1,0 +1,42 @@
+{
+    "0": {
+        "id": 1776213329,
+        "name": "Holometer",
+        "deskripsi": null,
+        "gambar": "https://m.media-amazon.com/images/I/7168JUeq0bL.__AC_SX300_SY300_QL70_ML2_.jpg",
+        "kategori": "Alat Praktikum",
+        "jumlah": "5"
+    },
+    "2": {
+        "id": 1776213471,
+        "name": "Multimeter Digital",
+        "deskripsi": null,
+        "gambar": "https://img.freepik.com/premium-photo/digital-multimeter-white-background_894067-17610.jpg",
+        "kategori": "Alat Praktikum",
+        "jumlah": "3"
+    },
+    "3": {
+        "id": 1776213598,
+        "name": "GPU GTX 1080 TI FE",
+        "deskripsi": null,
+        "gambar": "https://cdn.mos.cms.futurecdn.net/HAzVQfVxsUnhgVrQTXALyg.jpg",
+        "kategori": "Komputer",
+        "jumlah": "1"
+    },
+    "4": {
+        "id": 1776213769,
+        "name": "Mikroskop",
+        "deskripsi": null,
+        "gambar": "https://www.lichtmikroskop.net/mikroskop-kaufen/bilder/bresser-mikroskop-researcher-trino.jpg",
+        "kategori": "Elektronik",
+        "jumlah": "4"
+    },
+    "5": {
+        "id": 1776213831,
+        "name": "Modem indihome",
+        "deskripsi": null,
+        "gambar": "https://coolkas.com/wp-content/uploads/2025/05/id-11134207-7rbk8-m6amgzy63874d31.jpg",
+        "kategori": "Jaringan",
+        "jumlah": "5"
+    }
+}

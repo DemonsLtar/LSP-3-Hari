@@ -1,0 +1,37 @@
+{
+    "5": {
+        "id": 1776048907,
+        "name": "Priperal Kesehatan",
+        "gambar": "https://www.galerimedika.com/image/catalog/pavblog/img/afblg-silabus-12.jpg",
+        "kategori": "Alat Kesehatan",
+        "deskripsi": "asdasdasdasdads"
+    },
+    "6": {
+        "id": 1776056283,
+        "name": "tes",
+        "deskripsi": null,
+        "gambar": "https://www.galerimedika.com/image/catalog/pavblog/img/afblg-silabus-12.jpg",
+        "kategori": "Tablet"
+    },
+    "7": {
+        "id": 1776056415,
+        "name": "tes",
+        "deskripsi": "tse",
+        "gambar": "https://www.galerimedika.com/image/catalog/pavblog/img/afblg-silabus-12.jpg",
+        "kategori": "Tablet"
+    },
+    "8": {
+        "id": 1776056797,
+        "name": "Priperal Kesehatan",
+        "deskripsi": "sangat menyehatkan",
+        "gambar": "https://static.vecteezy.com/system/resources/thumbnails/027/422/517/small_2x/transparent-watercolor-winter-splash-ai-generative-png.png",
+        "kategori": "Alat Kesehatan"
+    },
+    "9": {
+        "id": 1776057077,
+        "name": "obat batuk",
+        "deskripsi": "meredakan batuk berdahakkkkk",
+        "gambar": "https://static.vecteezy.com/system/resources/thumbnails/027/422/517/small_2x/transparent-watercolor-winter-splash-ai-generative-png.png",
+        "kategori": "Tablet"
+    }
+}
